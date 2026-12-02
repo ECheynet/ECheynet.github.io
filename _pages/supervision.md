@@ -43,7 +43,14 @@ My supervision spans engineering, geoscience, energy systems, and interdisciplin
 
 ## Planned MSc supervision
 
-I will be the main supervisor for Ingeborg Torild Knappen Kahrs at UiB. Her MSc project is expected to start and finish in 2027.
+I will be the main supervisor for the following MSc students at UiB.
+
+| Student                       | Expected period         | Topic                                       |
+| ----------------------------- | ----------------------- | ------------------------------------------- |
+| Ingeborg Torild Knappen Kahrs | 2027 (start and finish) | To be determined                            |
+| Ruben Dion Frans              | From 2027               | A vulnerability map of heat waves in Europe |
+| Kamala Priya Akurathi         | From 2027               | To be determined                            |
+| Dorah Godfrey Eliphass        | From 2027               | To be determined                            |
 
 ## Completed MSc supervision
 
